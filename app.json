@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "YÖKDİL Çalışma",
+    "slug": "yokdil-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "yokdil",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#121620"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yokdil.app",
+      "minimumOsVersion": "16.0",
+      "deploymentTarget": "16.0",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "PDF sayfalarını ve kırpılan görselleri fotoğraf galerinize kaydetmek için erişim gerekiyor.",
+        "NSPhotoLibraryAddUsageDescription": "Uygulama içerisinden kırptığınız PDF görsellerini galeriye kaydedebilmek için bu izne ihtiyacımız vardır.",
+        "NSCameraUsageDescription": "PDF içindeki QR kodları taramak için kamera erişimi gerekiyor."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#121620"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.yokdil.app"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#febd01",
+          "sounds": []
+        }
+      ],
+      "expo-sqlite",
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.729425867994-udsdn982llrj7517cvjbidm0krnpvsi6"
+        }
+      ],
+      "./plugins/withPdfTextModule"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "abe8dae1-6148-4fc1-84da-c49525f1a9b6"
+      }
+    },
+    "owner": "frtbt"
+  }
+}
